@@ -1,0 +1,47 @@
+{
+  "source": "doi:10.3389/fvets.2025.1630083",
+  "protocol": "leave-one-cow-out, 10 folds, 5s windows @10Hz, 50% overlap",
+  "n_windows": 10241,
+  "n_cows": 10,
+  "best_model": "svm",
+  "paper_random_split_macro_f1": 0.9625,
+  "our_random_split_macro_f1": 0.773,
+  "table": [
+    {
+      "method": "majority",
+      "accuracy": 0.441,
+      "macro_f1": 0.12,
+      "f1_walking": 0.0,
+      "f1_grazing": 0.0,
+      "f1_resting": 0.612,
+      "f1_misc": 0.0
+    },
+    {
+      "method": "nearest_centroid",
+      "accuracy": 0.758,
+      "macro_f1": 0.589,
+      "f1_walking": 0.598,
+      "f1_grazing": 0.905,
+      "f1_resting": 0.806,
+      "f1_misc": 0.453
+    },
+    {
+      "method": "svm",
+      "accuracy": 0.797,
+      "macro_f1": 0.62,
+      "f1_walking": 0.615,
+      "f1_grazing": 0.934,
+      "f1_resting": 0.838,
+      "f1_misc": 0.476
+    },
+    {
+      "method": "gradient_boosting",
+      "accuracy": 0.773,
+      "macro_f1": 0.614,
+      "f1_walking": 0.607,
+      "f1_grazing": 0.925,
+      "f1_resting": 0.808,
+      "f1_misc": 0.455
+    }
+  ]
+}

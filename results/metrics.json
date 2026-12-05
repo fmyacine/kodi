@@ -1,0 +1,90 @@
+{
+  "horizon_h": 12,
+  "model": "random_forest",
+  "model_alert_threshold": 0.47,
+  "watch_threshold": 0.25,
+  "model_auc": 0.8087330124663683,
+  "thresholds": {
+    "temp_rule": 2.9,
+    "act_rule": 0.6900000000000001,
+    "or_rule": [
+      3.0,
+      0.4
+    ]
+  },
+  "point_metrics": {
+    "temp_rule": {
+      "precision": 0.7134502923976608,
+      "recall": 0.39869281045751637,
+      "f1": 0.5115303983228512,
+      "specificity": 0.9765998089780324
+    },
+    "act_rule": {
+      "precision": 0.1658206429780034,
+      "recall": 0.3202614379084967,
+      "f1": 0.21850613154960982,
+      "specificity": 0.7645654250238777
+    },
+    "or_rule": {
+      "precision": 0.7159763313609467,
+      "recall": 0.3954248366013072,
+      "f1": 0.5094736842105263,
+      "specificity": 0.9770773638968482
+    },
+    "model": {
+      "precision": 0.8835978835978836,
+      "recall": 0.545751633986928,
+      "f1": 0.6747474747474748,
+      "specificity": 0.9894937917860553
+    }
+  },
+  "event_metrics": {
+    "act_rule": {
+      "n_events": 7,
+      "n_detected": 7,
+      "detection_rate": 1.0,
+      "n_flagged_24h_before_onset": 7,
+      "median_lead_vs_onset_h": 76.58999999999997,
+      "median_days_ahead_of_farmer": 5.192916666666666,
+      "milk_value_avoided_dzd": 46956.375000000015
+    },
+    "model": {
+      "n_events": 7,
+      "n_detected": 6,
+      "detection_rate": 0.8571428571428571,
+      "n_flagged_24h_before_onset": 2,
+      "median_lead_vs_onset_h": -6.144999999999982,
+      "median_days_ahead_of_farmer": 2.065,
+      "milk_value_avoided_dzd": 22978.125
+    },
+    "or_rule": {
+      "n_events": 7,
+      "n_detected": 7,
+      "detection_rate": 1.0,
+      "n_flagged_24h_before_onset": 2,
+      "median_lead_vs_onset_h": -15.139999999999986,
+      "median_days_ahead_of_farmer": 1.8112500000000011,
+      "milk_value_avoided_dzd": 22330.6875
+    },
+    "temp_rule": {
+      "n_events": 7,
+      "n_detected": 7,
+      "detection_rate": 1.0,
+      "n_flagged_24h_before_onset": 2,
+      "median_lead_vs_onset_h": -17.149999999999977,
+      "median_days_ahead_of_farmer": 1.3879166666666667,
+      "milk_value_avoided_dzd": 21430.6875
+    }
+  },
+  "false_alarms_per_100_animal_days": {
+    "temp_rule": 11.76,
+    "act_rule": 119.28,
+    "or_rule": 11.52,
+    "model": 5.28
+  },
+  "milk_assumptions": {
+    "liters_per_day": 18.0,
+    "dzd_per_liter": 75.0
+  },
+  "note": "synthetic data (generate_data.py); OOF = out-of-fold predictions"
+}
